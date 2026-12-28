@@ -1,2 +1,4 @@
 today is sunday
 practising git stash
+learning git merge conflict
+
